@@ -201,6 +201,16 @@
 
 ---
 
+### 🌟 Featured Projects / Proyectos Destacados
+
+| Project / Proyecto | Stack | Description / Descripción |
+| --- | --- | --- |
+| [**TaskFlow**](https://github.com/Anto-Jaimes/taskflow) | React · TypeScript · Tailwind · Node.js · Express | Full-stack Kanban task manager with drag & drop, priorities, filters & stats / Gestor Kanban con drag & drop, prioridades y estadísticas |
+| [**ShopHub**](https://github.com/Anto-Jaimes/shophub) | Next.js · TypeScript · Tailwind · NestJS | Full-stack tech e-commerce with catalog, cart drawer, stock control & orders / E-commerce tech con catálogo, carrito, stock y órdenes |
+| [**BetPulse**](https://github.com/Anto-Jaimes/betpulse) | Vue 3 · TypeScript · Tailwind · Fastify | Responsive Web & Mobile sportsbook demo with virtual credits & live odds / Plataforma deportiva Web y Móvil con créditos virtuales y cuotas |
+
+---
+
 ### 📫 Contact / Contacto
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:antonelajaimesdaza@gmail.com)
