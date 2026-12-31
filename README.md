@@ -212,6 +212,7 @@
 | [**PulseChat**](https://github.com/Anto-Jaimes/pulsechat) | Astro · TypeScript · Tailwind · Socket.io | Real-time multi-room chat app with live presence & typing indicators / Chat en tiempo real por salas con presencia y estado de escritura |
 | [**MediBook**](https://github.com/Anto-Jaimes/medibook) | SolidJS · Express · SQLite · Redis · Docker · K8s | Medical appointment booking with SQLite (SQL), Redis cache (NoSQL) & Docker/K8s / Reserva de citas médicas con SQLite, caché Redis y Docker/K8s |
 | [**PromptLab**](https://github.com/Anto-Jaimes/promptlab) | Preact · TypeScript · Tailwind · Hono | AI Prompt Studio with dynamic `{{variables}}`, multi-LLM templates & token estimation / Estudio de prompts IA con variables dinámicas y estimación de tokens |
+| [**LearnHub**](https://github.com/Anto-Jaimes/learnhub) | Angular 19 · TypeScript · Express · Swagger/OpenAPI | Online courses LMS with Signals, lesson tracking & interactive OpenAPI 3.0 docs / Plataforma LMS con Angular 19 Signals, progreso y Swagger |
 
 ---
 
