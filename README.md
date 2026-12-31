@@ -211,6 +211,7 @@
 | [**FinTrack**](https://github.com/Anto-Jaimes/fintrack) | Svelte 5 · TypeScript · Tailwind · GraphQL | Full-stack personal finance dashboard with income, expenses & savings analytics / Gestor de finanzas personales con ingresos, gastos y ahorro |
 | [**PulseChat**](https://github.com/Anto-Jaimes/pulsechat) | Astro · TypeScript · Tailwind · Socket.io | Real-time multi-room chat app with live presence & typing indicators / Chat en tiempo real por salas con presencia y estado de escritura |
 | [**MediBook**](https://github.com/Anto-Jaimes/medibook) | SolidJS · Express · SQLite · Redis · Docker · K8s | Medical appointment booking with SQLite (SQL), Redis cache (NoSQL) & Docker/K8s / Reserva de citas médicas con SQLite, caché Redis y Docker/K8s |
+| [**PromptLab**](https://github.com/Anto-Jaimes/promptlab) | Preact · TypeScript · Tailwind · Hono | AI Prompt Studio with dynamic `{{variables}}`, multi-LLM templates & token estimation / Estudio de prompts IA con variables dinámicas y estimación de tokens |
 
 ---
 
