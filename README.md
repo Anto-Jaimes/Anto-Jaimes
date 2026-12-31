@@ -210,6 +210,7 @@
 | [**BetPulse**](https://github.com/Anto-Jaimes/betpulse) | Vue 3 · TypeScript · Tailwind · Fastify | Responsive Web & Mobile sportsbook demo with virtual credits & live odds / Plataforma deportiva Web y Móvil con créditos virtuales y cuotas |
 | [**FinTrack**](https://github.com/Anto-Jaimes/fintrack) | Svelte 5 · TypeScript · Tailwind · GraphQL | Full-stack personal finance dashboard with income, expenses & savings analytics / Gestor de finanzas personales con ingresos, gastos y ahorro |
 | [**PulseChat**](https://github.com/Anto-Jaimes/pulsechat) | Astro · TypeScript · Tailwind · Socket.io | Real-time multi-room chat app with live presence & typing indicators / Chat en tiempo real por salas con presencia y estado de escritura |
+| [**MediBook**](https://github.com/Anto-Jaimes/medibook) | SolidJS · Express · SQLite · Redis · Docker · K8s | Medical appointment booking with SQLite (SQL), Redis cache (NoSQL) & Docker/K8s / Reserva de citas médicas con SQLite, caché Redis y Docker/K8s |
 
 ---
 
